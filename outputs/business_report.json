@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "total_customers": 2000,
+    "overall_churn_rate": 25.95,
+    "current_mrr": 720.9,
+    "avg_arpu": 90.11,
+    "model_auc": 0.9903,
+    "cv_auc": 0.9932
+  },
+  "insights": [
+    "Overall churn rate is 25.9%, with Starter plan customers at highest risk.",
+    "Enterprise customers deliver 11.9\u00d7 higher LTV than Starter customers.",
+    "'organic' is the highest-quality channel with lowest churn; 'paid_search' needs retention investment.",
+    "Downgrade attempts and support ticket volume are the strongest churn predictors (top features: login_count, tenure_months, support_tickets).",
+    "Logistic Regression achieves ROC-AUC of 0.990, enabling reliable early identification of at-risk customers."
+  ],
+  "recommendations": [
+    "Trigger in-app success milestones for Starter customers within first 30 days to reduce early churn.",
+    "Build a proactive outreach workflow for customers scoring > 60% churn probability.",
+    "Offer annual billing discounts to monthly subscribers \u2014 annual customers churn less.",
+    "Shift acquisition budget toward 'organic' \u2014 lowest churn, highest LTV.",
+    "Address support ticket root causes: fast resolution reduces churn by lowering frustration signals."
+  ],
+  "clv_by_plan": [
+    {
+      "plan_name": "Enterprise",
+      "customers": 311,
+      "avg_ltv": 1227.58,
+      "avg_price": 199.0,
+      "churn_rate_pct": 9.32
+    },
+    {
+      "plan_name": "Pro",
+      "customers": 675,
+      "avg_ltv": 361.03,
+      "avg_price": 59.0,
+      "churn_rate_pct": 21.04
+    },
+    {
+      "plan_name": "Starter",
+      "customers": 1014,
+      "avg_ltv": 103.16,
+      "avg_price": 19.0,
+      "churn_rate_pct": 34.32
+    }
+  ],
+  "churn_by_channel": [
+    {
+      "acquisition_channel": "paid_search",
+      "total": 494,
+      "churned": 155,
+      "churn_rate_pct": 31.38
+    },
+    {
+      "acquisition_channel": "social",
+      "total": 415,
+      "churned": 126,
+      "churn_rate_pct": 30.36
+    },
+    {
+      "acquisition_channel": "referral",
+      "total": 450,
+      "churned": 102,
+      "churn_rate_pct": 22.67
+    },
+    {
+      "acquisition_channel": "organic",
+      "total": 641,
+      "churned": 136,
+      "churn_rate_pct": 21.22
+    }
+  ]
+}

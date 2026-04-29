@@ -1,0 +1,4 @@
+plan_name,customers,avg_ltv,avg_price,churn_rate_pct
+Enterprise,311,1227.58,199.0,9.32
+Pro,675,361.03,59.0,21.04
+Starter,1014,103.16,19.0,34.32
